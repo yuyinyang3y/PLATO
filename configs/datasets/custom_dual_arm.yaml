@@ -1,0 +1,21 @@
+# Absolute EEF measurements and action targets ordered left then right.
+dataset:
+  format: lerobot
+  cameras:
+    head: observation.images.camera_0
+    left_wrist: observation.images.camera_1
+    right_wrist: observation.images.camera_2
+  dynamics: true
+  state:
+    key: observation.state
+    representation: absolute_eef
+    rotation: rotation_6d
+    normalization: dataset
+  action:
+    key: action
+    representation: absolute_eef
+    rotation: rotation_6d
+  language: {key: task}
+  policy_layout: robotwin
+  # Statistics must describe relative actions after conversion.
+  policy_normalization: estimate

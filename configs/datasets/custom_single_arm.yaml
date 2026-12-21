@@ -1,0 +1,20 @@
+# Single right arm. Set the camera names and stats for your robot.
+dataset:
+  format: lerobot
+  cameras:
+    head: observation.images.front
+    right_wrist: observation.images.wrist
+  dynamics: true
+  state:
+    key: observation.state
+    representation: absolute_eef
+    rotation: axis_angle
+    arm: right
+    normalization: dataset
+  action:
+    key: action
+    representation: delta_eef
+    rotation: axis_angle
+  language: {key: task}
+  policy_layout: robocasa
+  policy_normalization: estimate

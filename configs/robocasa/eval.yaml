@@ -1,0 +1,4 @@
+benchmark: robocasa
+seed: 195
+episodes: 50
+execute_steps: 32

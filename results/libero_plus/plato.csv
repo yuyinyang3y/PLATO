@@ -1,0 +1,8 @@
+task,setting,successes,trials,success_rate_percent
+libero_plus,Background Textures,1027,1076,95.4461
+libero_plus,Camera Viewpoints,1284,1599,80.3002
+libero_plus,Language Instructions,1322,1537,86.0117
+libero_plus,Light Conditions,1102,1142,96.4974
+libero_plus,Objects Layout,1306,1525,85.6393
+libero_plus,Robot Initial States,1304,1550,84.1290
+libero_plus,Sensor Noise,1564,1601,97.6889

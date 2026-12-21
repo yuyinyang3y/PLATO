@@ -1,0 +1,24 @@
+{
+  "dof_config": {
+    "master_right_ee_cartesian_pos": 3,
+    "master_right_ee_rotation": 3,
+    "master_right_gripper": 1,
+    "action_padding": 19
+  },
+  "agent_pos_config": {
+    "follow_right_ee_cartesian_pos": 3,
+    "follow_right_ee_rotation": 3,
+    "follow_right_gripper": 1,
+    "action_padding": 19
+  },
+  "action_horizon": 10,
+  "ar_dof_config": {
+    "master_right_ee_cartesian_pos": 3,
+    "master_right_ee_rotation": 3,
+    "master_right_gripper": 1
+  },
+  "action_horizon_flow": 10,
+  "noise_scheduler": null,
+  "use_state_string_representation": false,
+  "omit_state_input": false
+}

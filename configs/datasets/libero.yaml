@@ -1,0 +1,54 @@
+# Use with the corresponding benchmark recipe. Native actions must already use its controller convention.
+dataset:
+  format: lerobot
+  cameras:
+    head:
+    - image
+    - observation.images.head
+    - observation.images.image
+    - observation.images.agentview_rgb
+    right_wrist:
+    - wrist_image
+    - observation.images.right_wrist
+    - observation.images.wrist_image
+    - observation.images.eye_in_hand_rgb
+  dynamics: true
+  state:
+    key:
+    - observation.state
+    - state
+    representation: absolute_eef
+    rotation: axis_angle
+    indices:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    arm: right
+    normalization:
+      min:
+      - -0.3991249
+      - -0.2688351
+      - 0.038267
+      - 1.5089581
+      - -2.7197912
+      - -1.0805086
+      - 0.0017424
+      max:
+      - 0.1355651
+      - 0.3356649
+      - 1.270666
+      - 3.2773461
+      - 2.4061096
+      - 0.5977697
+      - 0.0403132
+  action:
+    key:
+    - action
+    - actions
+    representation: native
+  language:
+    key: task

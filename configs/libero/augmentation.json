@@ -1,0 +1,15 @@
+{
+  "rotation_degrees": 2.5,
+  "random_resized_crop_scale": [
+    0.8,
+    1.0
+  ],
+  "random_resized_crop_relative_ratio": [
+    0.9,
+    1.1
+  ],
+  "color_jitter_brightness": 0.3,
+  "color_jitter_contrast": 0.3,
+  "color_jitter_saturation": 0.3,
+  "color_jitter_hue": 0.05
+}

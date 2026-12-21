@@ -1,0 +1,4 @@
+benchmark: robotwin
+seed: 0
+episodes: 100
+execute_steps: 32

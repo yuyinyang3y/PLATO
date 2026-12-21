@@ -1,0 +1,5 @@
+dataset:
+  format: lerobot
+  cameras:
+    head: [observation.images.head, observation.image, image]
+  dynamics: false

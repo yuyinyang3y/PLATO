@@ -1,0 +1,40 @@
+{
+  "dof_config": {
+    "master_left_ee_cartesian_pos": 3,
+    "master_left_ee_rotation_6D": 6,
+    "master_left_gripper": 1,
+    "master_right_ee_cartesian_pos": 3,
+    "master_right_ee_rotation_6D": 6,
+    "master_right_gripper": 1,
+    "velocity_decomposed": 3,
+    "height": 1,
+    "head_actions": 2
+  },
+  "agent_pos_config": {
+    "follow_left_ee_cartesian_pos": 3,
+    "follow_left_ee_rotation_6D": 6,
+    "follow_left_gripper": 1,
+    "follow_right_ee_cartesian_pos": 3,
+    "follow_right_ee_rotation_6D": 6,
+    "follow_right_gripper": 1,
+    "velocity_decomposed": 3,
+    "height": 1,
+    "head_actions": 2
+  },
+  "action_horizon": 32,
+  "ar_dof_config": {
+    "master_left_ee_cartesian_pos": 3,
+    "master_left_ee_rotation_6D": 6,
+    "master_left_gripper": 1,
+    "master_right_ee_cartesian_pos": 3,
+    "master_right_ee_rotation_6D": 6,
+    "master_right_gripper": 1,
+    "velocity_decomposed": 3,
+    "height": 1,
+    "head_actions": 2
+  },
+  "action_horizon_flow": 32,
+  "noise_scheduler": null,
+  "use_state_string_representation": true,
+  "omit_state_input": false
+}

@@ -1,0 +1,4 @@
+benchmark: libero
+seed: 42
+episodes: 1
+execute_steps: 10

@@ -1,0 +1,68 @@
+# Use with the corresponding benchmark recipe. Native actions must already use its controller convention.
+dataset:
+  format: lerobot
+  # Wall-OSS RoboTwin downstream only. The action at t is the command for t.
+  # For raw, unshifted absolute poses see docs/robotwin.md.
+  right_padding: true
+  action_offset: 0
+  cameras:
+    head: observation.images.head
+    left_wrist: observation.images.left_wrist
+    right_wrist: observation.images.right_wrist
+  dynamics: true
+  state:
+    key:
+    - observation.state
+    - state
+    representation: absolute_eef
+    rotation: rotation_6d
+    normalization:
+      min:
+      - -0.4561381
+      - -0.3217338
+      - 0.7877446
+      - -0.2347003
+      - -0.9999956
+      - -0.9998545
+      - -0.2961634
+      - -0.9996853
+      - -0.944594
+      - -0.0192811
+      - -0.0953116
+      - -0.3304751
+      - 0.7881886
+      - -0.9966602
+      - -0.9999979
+      - -0.9999933
+      - -0.3202389
+      - -0.9999938
+      - -0.9676272
+      - -0.0187529
+      max:
+      - 0.0818537
+      - 0.1604275
+      - 1.1437141
+      - 0.9997403
+      - 0.9460681
+      - 0.999919
+      - 0.9999595
+      - 0.9998939
+      - 0.9999806
+      - 1.0
+      - 0.4092156
+      - 0.13872
+      - 1.1827267
+      - 0.2800978
+      - 0.9631585
+      - 0.9998599
+      - 0.9999951
+      - 0.999835
+      - 0.9999945
+      - 1.0
+  action:
+    key:
+    - action
+    - actions
+    representation: native
+  language:
+    key: task

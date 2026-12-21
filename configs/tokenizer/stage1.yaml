@@ -1,0 +1,81 @@
+stage: stage1
+seed: 29082026
+model:
+  vggt:
+    image_resolution: 256
+    dtype: bfloat16
+    depth: 24
+    freeze: true
+    preprocess_mode: balanced
+    patch_size: 16
+  encoder:
+    num_scene_queries: 128
+    teacher_dim: 2048
+    latent_dim: 1024
+    depth: 24
+    num_heads: 16
+    ffn_ratio: 4.0
+    dropout: 0.0
+    layer_scale_init: 1.0e-05
+  decoder:
+    patch_grid_size: 16
+    max_views: 3
+    num_heads: 16
+    features: 256
+    geometry_upsample_factor: 4
+    num_refinement_blocks: 2
+    geometry_resolution: 256
+    semantic_grid_size: 16
+    dino_dim: 1024
+    camera_pose_dropout: 0.8
+    num_camera_roles: 4
+  dynamics:
+    state_dim: 20
+    num_heads: 8
+    num_layers: 4
+    max_horizon: 32
+    dropout: 0.0
+  quantizer:
+    type: learned_vq
+    num_heads: 16
+    pre_layers: 16
+    post_layers: 12
+    dropout: 0.0
+    projection_dim: 256
+    expansion_dim: 512
+    codebook_size: 16384
+    codebook_dim: 16
+    head_mixing_dim: 512
+    use_cosine_sim: true
+    rotation_trick: false
+    commitment_weight: 0.25
+    ema_decay: 0.99
+    kmeans_init: true
+    kmeans_iters: 5
+    threshold_ema_dead_code: 0.01
+    dead_code_monitor_threshold: 0.1
+    codebook_diversity_loss_weight: 0.01
+    codebook_diversity_temperature: 10.0
+    decoder_style: titok_query
+    decoder_width: 1024
+    decoder_heads: 16
+    decoder_layers: 12
+  discrete_decoder:
+    camera_pose_dropout: 0.2
+  student_encoder:
+    enabled: true
+    train_all: true
+    train_last_n_blocks: 0
+    train_out_norm: true
+    train_scene_queries: true
+max_steps: 34000
+lr: 0.0001
+min_lr: 1.0e-6
+warmup: 1000
+schedule_steps: 100000
+batch_size: 18
+accumulation: 1
+clip: 1.0
+codebook_init_batches: 32
+robust_input_augmentation:
+  enabled: false

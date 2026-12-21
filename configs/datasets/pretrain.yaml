@@ -1,0 +1,9 @@
+dataset:
+  format: lerobot
+  cameras:
+    head: observation.images.head
+    left_wrist: observation.images.left_wrist
+    right_wrist: observation.images.right_wrist
+  state: {key: observation.state, representation: native}
+  action: {key: action, representation: native}
+  language: {key: task}
