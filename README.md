@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/PLATO.pdf"><b>Paper</b></a> &nbsp; · &nbsp;
+  <a href="https://arxiv.org/pdf/2612.34276"><b>Paper</b></a> &nbsp; · &nbsp;
   <a href="https://huggingface.co/yuyinyang3y/PLATO"><b>Hugging Face</b></a> &nbsp; · &nbsp;
   <a href="https://yuyinyang3y.github.io/PLATO/"><b>Website</b></a>
 </p>
@@ -215,7 +215,7 @@ Starting from the same PLATO-supervised 70k checkpoint, we added **current conti
 
 ## 📄 Citation and license
 
-If you use PLATO in your research, please cite our [ICLR 2027 paper](docs/PLATO.pdf).
+If you use PLATO in your research, please cite our [ICLR 2027 paper](https://arxiv.org/pdf/2612.34276).
 
 ```bibtex
 @inproceedings{yang2027plato,
